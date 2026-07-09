@@ -9,7 +9,6 @@ import {
   Quote,
   ChevronLeft,
   ChevronRight,
-  BookOpen,
   X,
   Phone,
   Mail,
@@ -25,9 +24,7 @@ import {
   PROJECTS,
   DESIGN_PROCESS,
   TESTIMONIALS,
-  BLOG_POSTS,
-  Project,
-  BlogPost
+  Project
 } from './data';
 
 import Navbar from './components/Navbar';
@@ -54,7 +51,6 @@ export default function App() {
   const [heroImageIdx, setHeroImageIdx] = useState(0);
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [activeProjectCategory, setActiveProjectCategory] = useState<string>('all');
-  const [selectedBlog, setSelectedBlog] = useState<BlogPost | null>(null);
   const [activeTestimonialIdx, setActiveTestimonialIdx] = useState(0);
 
   // Auto-advance hero carousel backgrounds
@@ -255,7 +251,7 @@ export default function App() {
                   
                   {/* Floating expertise medal */}
                   <div className="absolute bottom-6 left-6 right-6 bg-black/80 backdrop-blur-md border border-luxury-gold/30 rounded-xl p-4 flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-full bg-luxury-gold flex items-center justify-center text-black font-serif font-black text-lg">
+                    <div className="w-12 h-12 rounded-full bg-luxury-gold flex items-center justify-center text-black font-serif font-bold text-xl shrink-0 shadow-lg select-none">
                       5+
                     </div>
                     <div>
@@ -435,7 +431,7 @@ export default function App() {
                 <div className="absolute top-0 left-0 w-8 h-[1px] bg-luxury-gold/50" />
                 <div className="absolute top-0 left-0 w-[1px] h-8 bg-luxury-gold/50" />
 
-                <span className="block text-3xl md:text-4xl lg:text-5xl font-serif font-black text-white text-gradient-gold">
+                <span className="inline-block px-2 py-1 text-3xl md:text-4xl lg:text-5xl font-serif font-bold text-luxury-gold leading-none overflow-visible select-none">
                   {stat.value}
                 </span>
                 <span className="block text-xs font-mono text-luxury-gold uppercase tracking-widest">
@@ -531,101 +527,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* 8. BLOG SECTION (Aesthetic design insights with dynamic read panel) */}
-      <section id="blog" className="py-24 bg-black border-b border-zinc-900">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          
-          {/* Header */}
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
-            <div className="space-y-2">
-              <span className="text-xs font-mono uppercase tracking-[0.25em] text-luxury-gold block">
-                EDITORIAL INSIGHTS
-              </span>
-              <h2 className="text-3xl md:text-4xl font-serif text-white font-extrabold tracking-wide uppercase">
-                THE HAR GHAR LEDGER
-              </h2>
-            </div>
-            <p className="text-zinc-500 text-xs md:text-sm max-w-sm leading-relaxed">
-              Access curated guidelines on high-end construction materials, Vastu alignments, layout regulations, and upcoming interior design trends.
-            </p>
-          </div>
-
-          {/* Blogs list */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {BLOG_POSTS.map((post) => (
-              <article
-                key={post.id}
-                onClick={() => setSelectedBlog(post)}
-                className="group flex flex-col justify-between h-[450px] bg-zinc-950 border border-zinc-900 rounded-xl overflow-hidden cursor-pointer hover:border-luxury-gold/40 transition-all shadow-lg"
-              >
-                {/* Cover Image */}
-                <div className="h-44 w-full overflow-hidden relative">
-                  <img
-                    src={post.image}
-                    alt={post.title}
-                    className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-500"
-                    referrerPolicy="no-referrer"
-                  />
-                  <div className="absolute top-4 left-4">
-                    <span className="px-2.5 py-0.5 rounded text-[9px] font-mono tracking-widest bg-black text-luxury-gold uppercase">
-                      {post.category}
-                    </span>
-                  </div>
-                </div>
-
-                {/* Article Info */}
-                <div className="p-5 flex-1 flex flex-col justify-between">
-                  <div className="space-y-2">
-                    <div className="flex items-center gap-2 text-[10px] font-mono text-zinc-500">
-                      <span>{post.date}</span>
-                      <span>•</span>
-                      <span>{post.readTime}</span>
-                    </div>
-
-                    <h4 className="text-base font-serif text-white font-bold leading-tight group-hover:text-luxury-gold transition-colors line-clamp-2">
-                      {post.title}
-                    </h4>
-
-                    <p className="text-zinc-400 text-xs leading-relaxed line-clamp-3">
-                      {post.summary}
-                    </p>
-                  </div>
-
-                  {/* Author profile and CTA */}
-                  <div className="pt-4 border-t border-zinc-900 flex items-center justify-between">
-                    <div className="flex items-center gap-2.5">
-                      <div className="w-7 h-7 rounded-full overflow-hidden bg-zinc-800">
-                        <img
-                          src={post.author.image}
-                          alt={post.author.name}
-                          className="w-full h-full object-cover"
-                          referrerPolicy="no-referrer"
-                        />
-                      </div>
-                      <div>
-                        <span className="block text-[10px] font-bold text-white uppercase tracking-wide">
-                          {post.author.name}
-                        </span>
-                        <span className="block text-[8px] text-zinc-500 font-mono">
-                          {post.author.role}
-                        </span>
-                      </div>
-                    </div>
-
-                    <div className="flex items-center gap-1.5 text-[10px] font-mono text-luxury-gold tracking-widest uppercase">
-                      <span>READ</span>
-                      <BookOpen className="w-3.5 h-3.5" />
-                    </div>
-                  </div>
-                </div>
-
-              </article>
-            ))}
-          </div>
-
-        </div>
-      </section>
-
       {/* 9. CONTACT SECTION (Interactive Form + WhatsApp + Embedded Map) */}
       <section id="contact" ref={contactSectionRef} className="py-24 bg-zinc-950 border-b border-zinc-900 relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -692,96 +593,6 @@ export default function App() {
             project={selectedProject}
             onClose={() => setSelectedProject(null)}
           />
-        )}
-
-        {/* Blog Article Editorial Reader Portal */}
-        {selectedBlog && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 md:p-6 bg-black/95 overflow-y-auto no-scrollbar">
-            <div className="absolute inset-0 bg-black/85 backdrop-blur-md cursor-pointer" onClick={() => setSelectedBlog(null)} />
-            
-            <motion.div
-              initial={{ opacity: 0, scale: 0.95, y: 30 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.95, y: 30 }}
-              transition={{ duration: 0.4 }}
-              className="relative w-full max-w-3xl bg-zinc-950 border border-luxury-gold/30 rounded-2xl overflow-hidden z-10 p-6 md:p-8 my-8 shadow-2xl"
-            >
-              {/* Close Button */}
-              <button
-                onClick={() => setSelectedBlog(null)}
-                className="absolute top-4 right-4 z-20 w-8 h-8 flex items-center justify-center rounded-full bg-black border border-zinc-800 text-zinc-400 hover:text-white"
-                title="Close read window"
-              >
-                <X className="w-4 h-4" />
-              </button>
-
-              <div className="space-y-6 max-h-[80vh] overflow-y-auto no-scrollbar pr-1">
-                {/* Badge & Meta */}
-                <div className="flex items-center gap-3">
-                  <span className="px-2.5 py-0.5 rounded text-[10px] font-mono tracking-widest bg-luxury-gold/15 text-luxury-gold border border-luxury-gold/20 uppercase">
-                    {selectedBlog.category}
-                  </span>
-                  <span className="text-[10px] font-mono text-zinc-500">
-                    {selectedBlog.date} — {selectedBlog.readTime}
-                  </span>
-                </div>
-
-                {/* Title */}
-                <h3 className="text-2xl md:text-3xl font-serif text-white font-extrabold tracking-wide leading-snug">
-                  {selectedBlog.title}
-                </h3>
-
-                {/* Header Image */}
-                <div className="h-64 rounded-xl overflow-hidden">
-                  <img
-                    src={selectedBlog.image}
-                    alt={selectedBlog.title}
-                    className="w-full h-full object-cover"
-                    referrerPolicy="no-referrer"
-                  />
-                </div>
-
-                {/* Article Content paragraphs */}
-                <div className="space-y-4 text-zinc-300 text-xs md:text-sm leading-relaxed font-sans">
-                  {selectedBlog.content.map((p, i) => (
-                    <p key={i}>{p}</p>
-                  ))}
-                </div>
-
-                {/* Author signature footer */}
-                <div className="pt-6 border-t border-zinc-900 flex items-center justify-between">
-                  <div className="flex items-center gap-3">
-                    <div className="w-9 h-9 rounded-full overflow-hidden bg-zinc-800">
-                      <img
-                        src={selectedBlog.author.image}
-                        alt={selectedBlog.author.name}
-                        className="w-full h-full object-cover"
-                        referrerPolicy="no-referrer"
-                      />
-                    </div>
-                    <div>
-                      <span className="block text-xs font-bold text-white uppercase tracking-wider">
-                        {selectedBlog.author.name}
-                      </span>
-                      <span className="block text-[10px] text-zinc-500 font-mono">
-                        {selectedBlog.author.role}
-                      </span>
-                    </div>
-                  </div>
-
-                  <button
-                    onClick={() => {
-                      const text = `Hello HAR GHAR CREATION team, I read your article "${selectedBlog.title}" and would love some design advice on a similar concept.`;
-                      window.open(`https://wa.me/${COMPANY_INFO.whatsapp}?text=${encodeURIComponent(text)}`, '_blank');
-                    }}
-                    className="px-4 py-2 rounded bg-zinc-900 border border-zinc-800 hover:border-luxury-gold text-[10px] font-mono text-zinc-400 hover:text-white tracking-wider uppercase transition-colors"
-                  >
-                    Discuss on WhatsApp
-                  </button>
-                </div>
-              </div>
-            </motion.div>
-          </div>
         )}
 
       </AnimatePresence>

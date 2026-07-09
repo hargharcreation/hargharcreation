@@ -30,7 +30,7 @@ export default function ServiceCard({ service, index }: ServiceCardProps) {
       transition={{ duration: 0.5, delay: index * 0.1 }}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
-      className="relative overflow-hidden bg-zinc-950 border border-zinc-900 rounded-xl p-6 transition-all duration-300 hover:border-luxury-gold/40 flex flex-col justify-between h-[360px] group"
+      className="relative overflow-hidden bg-zinc-950 border border-zinc-900 rounded-xl p-6 transition-all duration-300 hover:border-luxury-gold/40 flex flex-col justify-between min-h-[380px] h-full group"
     >
       {/* Background Graphic Watermark */}
       <div className="absolute top-0 right-0 -translate-y-6 translate-x-6 w-32 h-32 rounded-full bg-luxury-gold/5 blur-2xl group-hover:bg-luxury-gold/10 transition-colors pointer-events-none" />
@@ -56,17 +56,12 @@ export default function ServiceCard({ service, index }: ServiceCardProps) {
 
         {/* Deliverables / Checklist - Visible always, highlighted on hover */}
         <ul className="space-y-2 mt-4">
-          {service.details.slice(0, 3).map((detail, idx) => (
+          {service.details.map((detail, idx) => (
             <li key={idx} className="flex items-start gap-2 text-[11px] text-zinc-500 group-hover:text-zinc-300 transition-colors">
               <Check className="w-3 h-3 text-luxury-gold/70 mt-0.5 shrink-0" />
               <span>{detail}</span>
             </li>
           ))}
-          {service.details.length > 3 && (
-            <li className="text-[10px] text-zinc-600 italic font-mono pl-5">
-              + and more specifications
-            </li>
-          )}
         </ul>
       </div>
     </motion.div>

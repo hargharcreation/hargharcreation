@@ -21,7 +21,7 @@ export default function Navbar({ onBookClick }: NavbarProps) {
       }
 
       // Quick active section check
-      const sections = ['home', 'about', 'services', 'projects', 'process', 'blog', 'contact'];
+      const sections = ['home', 'about', 'services', 'projects', 'process', 'testimonials', 'contact'];
       for (const section of sections) {
         const el = document.getElementById(section);
         if (el) {
@@ -44,7 +44,7 @@ export default function Navbar({ onBookClick }: NavbarProps) {
     { label: 'Services', href: '#services', id: 'services' },
     { label: 'Projects', href: '#projects', id: 'projects' },
     { label: 'Process', href: '#process', id: 'process' },
-    { label: 'Insights', href: '#blog', id: 'blog' },
+    { label: 'Testimonials', href: '#testimonials', id: 'testimonials' },
     { label: 'Contact', href: '#contact', id: 'contact' },
   ];
 
