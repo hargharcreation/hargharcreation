@@ -67,7 +67,7 @@ export const COMPANY_INFO = {
   subHeadline: "Transforming Homes, Villas, and Commercial Spaces with Innovative Architecture & Turnkey Interior Solutions.",
   address: "First Floor Shop, 54, MKM Market Rd, opp. Ryder's Sports Academy, Block G, Sushant Lok 2, Sector 57, Gurugram, Haryana 122001",
   phone: "+91 98119 99539",
-  email: "design@hargharcreation.com",
+  email: "hargharcreation@gmail.com",
   whatsapp: "919811999539",
   mapsEmbed: "https://maps.google.com/maps?q=First%20Floor%20Shop%2C%2054%2C%20MKM%20Market%20Rd%2C%20opp.%20Ryder's%20Sports%20Academy%2C%20Block%20G%2C%20Sushant%20Lok%202%2C%20Sector%2057%2C%20Gurugram%2C%20Haryana%20122001&t=&z=15&ie=UTF8&iwloc=&output=embed",
   socials: {

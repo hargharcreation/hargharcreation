@@ -5,7 +5,7 @@ interface LogoProps {
   color?: string;
 }
 
-export default function Logo({ className = "w-10 h-10", color = "#2b76b9" }: LogoProps) {
+export default function Logo({ className = "w-10 h-10", color = "#C5A059" }: LogoProps) {
   return (
     <svg
       viewBox="0 0 200 200"

@@ -140,9 +140,6 @@ Please check and confirm my slot.`;
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
       {/* Contact Form Console */}
       <div className="lg:col-span-7 bg-zinc-950/60 backdrop-blur-md border border-zinc-800 rounded-2xl p-6 md:p-8 relative">
-        <div className="absolute top-0 right-8 -translate-y-1/2 px-3 py-1 rounded bg-luxury-gold/10 border border-luxury-gold/30 text-[10px] font-mono text-luxury-gold uppercase tracking-widest flex items-center gap-1.5">
-          <Sparkles className="w-3 h-3 animate-pulse" /> Free site visit included
-        </div>
 
         <h3 className="text-xl md:text-2xl font-serif text-white mb-6 tracking-wide font-semibold">
           Book Design Consultation
@@ -336,7 +333,7 @@ Please check and confirm my slot.`;
             <div className="flex items-start gap-3">
               <MapPin className="w-4 h-4 text-zinc-500 mt-1 shrink-0" />
               <div>
-                <p className="text-xs font-semibold text-zinc-200">Gurgaon Hub</p>
+                <p className="text-xs font-semibold text-zinc-200">Gurgaon</p>
                 <p className="text-xs text-zinc-400 leading-relaxed mt-0.5">
                   {COMPANY_INFO.address}
                 </p>
@@ -353,65 +350,6 @@ Please check and confirm my slot.`;
               </div>
             </div>
           </div>
-        </div>
-
-        {/* Live consultation ledger (archived states) */}
-        <div className="bg-zinc-950/40 border border-zinc-900 rounded-2xl p-6 flex-1 flex flex-col justify-between">
-          <div>
-            <div className="flex items-center justify-between mb-4">
-              <h4 className="text-sm font-mono uppercase tracking-widest text-white font-semibold flex items-center gap-2">
-                <Calendar className="w-4 h-4 text-luxury-gold" /> Booking Ledger
-              </h4>
-              <span className="text-[10px] font-mono bg-zinc-800 text-zinc-300 px-2 py-0.5 rounded">
-                Local Cache
-              </span>
-            </div>
-
-            {savedBookings.length === 0 ? (
-              <div className="py-8 text-center">
-                <p className="text-xs text-zinc-500 leading-relaxed italic">
-                  No active consultation slots saved on this device. Use the form to file your first conceptual plan.
-                </p>
-              </div>
-            ) : (
-              <div className="space-y-3 max-h-[220px] overflow-y-auto no-scrollbar pr-1">
-                {savedBookings.map((b) => (
-                  <div key={b.id} className="p-3 bg-zinc-900/60 border border-zinc-800 rounded-lg text-xs relative group">
-                    <div className="flex justify-between items-start mb-1">
-                      <span className="font-semibold text-zinc-200">{b.propertyType}</span>
-                      <span className="text-[10px] bg-luxury-gold/10 text-luxury-gold border border-luxury-gold/20 px-1.5 py-0.5 rounded">
-                        {b.status}
-                      </span>
-                    </div>
-                    <p className="text-[10px] text-zinc-400">Client: {b.name} ({b.budget})</p>
-                    <p className="text-[9px] text-zinc-500 mt-1">{b.timestamp}</p>
-                    
-                    <div className="absolute right-2 bottom-2 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1.5">
-                      <button
-                        onClick={() => triggerWhatsAppForSaved(b)}
-                        className="text-[10px] bg-emerald-600/20 hover:bg-emerald-600 text-emerald-400 hover:text-white px-2 py-1 rounded transition-colors"
-                      >
-                        Push WA
-                      </button>
-                      <button
-                        onClick={() => handleDeleteBooking(b.id)}
-                        className="p-1 text-zinc-500 hover:text-red-400 rounded"
-                        title="Delete record"
-                      >
-                        <Trash2 className="w-3.5 h-3.5" />
-                      </button>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            )}
-          </div>
-
-          {savedBookings.length > 0 && (
-            <div className="mt-4 pt-3 border-t border-zinc-900 text-[10px] text-zinc-500 text-center font-mono">
-              Your data is secured client-side using localStorage.
-            </div>
-          )}
         </div>
       </div>
     </div>
