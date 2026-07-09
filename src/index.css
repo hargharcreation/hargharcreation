@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-gold-50: #fbf8f1;
+  --color-gold-100: #f5edd9;
+  --color-gold-200: #ebd8b1;
+  --color-gold-300: #deb97d;
+  --color-gold-400: #cf964a;
+  --color-gold-500: #c58133;
+  --color-gold-600: #ad6527;
+  --color-gold-700: #8d4a22;
+  --color-gold-800: #733c21;
+  --color-gold-900: #5f321f;
+  --color-gold-950: #35180f;
+  
+  --color-luxury-gold: #C5A059;
+  --color-luxury-bronze: #C5A059;
+  --color-luxury-charcoal: #161619;
+  --color-luxury-slate: #242429;
+  --color-luxury-dark: #121214;
+  
+  --color-zinc-950: #161619;
+  --color-zinc-900: #1C1C20;
+  --color-zinc-800: #242429;
+  --color-black: #121214;
+}
+
+/* Custom styles and glassmorphic utilities */
+.glass-panel {
+  background: rgba(22, 22, 25, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(197, 160, 89, 0.15);
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(197, 160, 89, 0.25);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #FFF 30%, #C5A059 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-gold-full {
+  background: linear-gradient(135deg, #F5EDD9 0%, #C5A059 50%, #8D4A22 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Hide scrollbar but keep functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Before/After slider line custom styles */
+.slider-handle-glow {
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
