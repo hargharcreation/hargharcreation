@@ -77,7 +77,7 @@ export default function Navbar({ onBookClick }: NavbarProps) {
             }}
             className="flex items-center gap-2 group"
           >
-            <Logo className="w-10 h-10 transition-transform group-hover:scale-105 duration-300" />
+            <Logo className="w-14 h-14 transition-transform group-hover:scale-105 duration-300" />
             <div>
               <span className="block text-sm sm:text-base font-serif font-bold tracking-widest text-white leading-none group-hover:text-luxury-gold transition-colors">
                 HAR GHAR CREATION
