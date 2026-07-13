@@ -1,9 +1,8 @@
 {
-  "redirects": [
+  "rewrites": [
     {
       "source": "/about",
-      "destination": "/",
-      "permanent": true
+      "destination": "/"
     }
   ]
 }
