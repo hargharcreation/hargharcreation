@@ -160,7 +160,7 @@ export default function App() {
               onClick={handleBookConsultationClick}
               className="w-full sm:w-auto px-8 py-4 bg-[#C5A059] text-black text-xs uppercase tracking-widest font-bold flex items-center justify-center hover:bg-black hover:text-white border border-[#C5A059] transition-all duration-300 shadow-xl hover:shadow-luxury-gold/15 cursor-pointer"
             >
-              Book Free Consultation
+              Book Consultation
             </button>
             <button
               id="hero-view-projects"
@@ -566,7 +566,7 @@ export default function App() {
               </span>
               <p className="text-xs font-bold text-white mt-1">HAR GHAR CREATION HEADQUARTERS</p>
               <p className="text-[10px] text-zinc-400 mt-1 leading-relaxed">
-                Plot 422, Phase V, Udyog Vihar, Sector 19, Gurgaon, Haryana 122016
+                {COMPANY_INFO.address}
               </p>
               <div className="flex gap-4 mt-3 pt-3 border-t border-zinc-800/60 text-[10px] font-mono text-zinc-500">
                 <span className="flex items-center gap-1"><Clock className="w-3 h-3 text-luxury-gold" /> 10:00 AM - 7:00 PM</span>

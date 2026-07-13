@@ -305,7 +305,7 @@ Please check and confirm my slot.`;
                   </>
                 ) : (
                   <>
-                    <Send className="w-4 h-4 stroke-2" /> Book Free Consultation
+                    <Send className="w-4 h-4 stroke-2" /> Book Consultation
                   </>
                 )}
               </button>
@@ -343,7 +343,7 @@ Please check and confirm my slot.`;
             <div className="flex items-start gap-3">
               <Smartphone className="w-4 h-4 text-zinc-500 mt-1 shrink-0" />
               <div>
-                <p className="text-xs font-semibold text-zinc-200">Consultation Hotline</p>
+                <p className="text-xs font-semibold text-zinc-200">Consultation Number</p>
                 <p className="text-xs text-zinc-400 leading-relaxed mt-0.5">
                   {COMPANY_INFO.phone}
                 </p>

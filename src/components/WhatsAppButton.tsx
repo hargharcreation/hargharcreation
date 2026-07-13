@@ -15,7 +15,7 @@ export default function WhatsAppButton() {
   }, []);
 
   const handleWhatsAppRedirect = () => {
-    const textMessage = "Hello HAR GHAR CREATION, I would like to book a free consultation for an upcoming architecture/interior project. Please share available slots.";
+    const textMessage = "Hello HAR GHAR CREATION, I would like to book a consultation for an upcoming architecture/interior project. Please share available slots.";
     const encoded = encodeURIComponent(textMessage);
     window.open(`https://wa.me/${COMPANY_INFO.whatsapp}?text=${encoded}`, '_blank');
   };

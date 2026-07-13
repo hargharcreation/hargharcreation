@@ -322,7 +322,7 @@ export const PROJECTS: Project[] = [
 export const DESIGN_PROCESS: ProcessStep[] = [
   {
     step: "01",
-    title: "Free Consultation",
+    title: "Consultation",
     description: "We meet at our office or your site to understand your vision, functional requirements, timeline, budget, and design aspirations. We provide an initial walkthrough of possibilities.",
     deliverables: [
       "Requirements gathering questionnaire",
