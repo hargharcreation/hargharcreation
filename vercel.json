@@ -1,7 +1,8 @@
 {
+  "trailingSlash": true,
   "rewrites": [
     {
-      "source": "/about",
+      "source": "/(.*)",
       "destination": "/"
     }
   ]
